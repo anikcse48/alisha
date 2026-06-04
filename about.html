@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>About Us - Kaira Fashion Store</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;700&family=Marcellus&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Jost', sans-serif; }
+        .navbar { background: #ffffff !important; box-shadow: 0 2px 15px rgba(0,0,0,0.05); }
+        .about-hero { background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%); padding: 100px 0; }
+        .team-card { transition: transform 0.3s; border: none; box-shadow: 0 5px 20px rgba(0,0,0,0.05); }
+        .team-card:hover { transform: translateY(-10px); }
+        .counter { font-size: 48px; font-weight: bold; color: #000; }
+        footer { background: #111; color: #fff; padding: 50px 0 20px; margin-top: 60px; }
+    </style>
+</head>
+<body>
+
+<!-- Navigation -->
+<nav class="navbar navbar-expand-lg py-3">
+    <div class="container">
+        <a class="navbar-brand fw-bold fs-3" href="index.html">KAIRA</a>
+        <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto gap-3">
+                <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link active" href="about.html">About</a></li>
+                <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                <li class="nav-item"><a class="nav-link" href="product-detail.html">Single Item</a></li>
+                <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="about-hero">
+    <div class="container text-center">
+        <h1 class="display-3 fw-light mb-3">About Kaira</h1>
+        <p class="lead mx-auto" style="max-width: 600px;">We believe in timeless style, sustainable fashion, and empowering individuals through elegant design.</p>
+    </div>
+</section>
+
+<!-- Story Section -->
+<section class="py-5">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-md-6 mb-4">
+                <img src="https://placehold.co/600x400/2c3e50/white?text=Our+Story" class="img-fluid rounded-4 shadow" alt="Our Story">
+            </div>
+            <div class="col-md-6">
+                <h2 class="mb-3">Our Story</h2>
+                <p class="text-muted">Founded in 2020, Kaira started with a simple mission: to create clothing that makes people feel confident, comfortable, and stylish. What began as a small boutique has grown into a global brand loved by thousands.</p>
+                <p class="text-muted">We source only the finest materials and work with ethical manufacturers to ensure every piece meets our high standards. Our designs blend modern aesthetics with timeless elegance.</p>
+                <div class="row mt-4">
+                    <div class="col-4 text-center">
+                        <div class="counter" id="years">5+</div>
+                        <small>Years of Excellence</small>
+                    </div>
+                    <div class="col-4 text-center">
+                        <div class="counter" id="customers">50K+</div>
+                        <small>Happy Customers</small>
+                    </div>
+                    <div class="col-4 text-center">
+                        <div class="counter" id="products">200+</div>
+                        <small>Unique Designs</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Mission & Vision -->
+<section class="bg-light py-5">
+    <div class="container">
+        <div class="row text-center">
+            <div class="col-md-4 mb-4">
+                <div class="p-4">
+                    <div class="display-1 mb-3">🎯</div>
+                    <h4>Our Mission</h4>
+                    <p class="text-muted">To deliver exceptional quality fashion that inspires confidence and celebrates individuality.</p>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="p-4">
+                    <div class="display-1 mb-3">👁️</div>
+                    <h4>Our Vision</h4>
+                    <p class="text-muted">To become a global leader in sustainable fashion while staying true to our artistic roots.</p>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="p-4">
+                    <div class="display-1 mb-3">💎</div>
+                    <h4>Our Values</h4>
+                    <p class="text-muted">Integrity, creativity, sustainability, and customer obsession drive everything we do.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Team Section -->
+<section class="py-5">
+    <div class="container">
+        <h2 class="text-center mb-5">Meet Our Creative Team</h2>
+        <div class="row g-4">
+            <div class="col-md-3">
+                <div class="team-card card text-center p-3">
+                    <img src="https://placehold.co/200x200/000/white?text=Sarah" class="rounded-circle mx-auto mt-3" style="width: 120px; height: 120px; object-fit: cover;">
+                    <div class="card-body">
+                        <h5 class="mb-0">Sarah Johnson</h5>
+                        <small class="text-muted">Creative Director</small>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="team-card card text-center p-3">
+                    <img src="https://placehold.co/200x200/000/white?text=Michael" class="rounded-circle mx-auto mt-3" style="width: 120px; height: 120px; object-fit: cover;">
+                    <div class="card-body">
+                        <h5 class="mb-0">Michael Chen</h5>
+                        <small class="text-muted">Head Designer</small>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="team-card card text-center p-3">
+                    <img src="https://placehold.co/200x200/000/white?text=Emma" class="rounded-circle mx-auto mt-3" style="width: 120px; height: 120px; object-fit: cover;">
+                    <div class="card-body">
+                        <h5 class="mb-0">Emma Rodriguez</h5>
+                        <small class="text-muted">Marketing Lead</small>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="team-card card text-center p-3">
+                    <img src="https://placehold.co/200x200/000/white?text=David" class="rounded-circle mx-auto mt-3" style="width: 120px; height: 120px; object-fit: cover;">
+                    <div class="card-body">
+                        <h5 class="mb-0">David Kim</h5>
+                        <small class="text-muted">Operations Manager</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer>
+    <div class="container text-center">
+        <p>&copy; 2025 Kaira Fashion Store. All rights reserved.</p>
+        <div class="mt-2">
+            <a href="index.html" class="text-white text-decoration-none mx-2">Home</a>
+            <a href="about.html" class="text-white text-decoration-none mx-2">About</a>
+            <a href="services.html" class="text-white text-decoration-none mx-2">Services</a>
+            <a href="product-detail.html" class="text-white text-decoration-none mx-2">Shop</a>
+            <a href="contact.html" class="text-white text-decoration-none mx-2">Contact</a>
+        </div>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
